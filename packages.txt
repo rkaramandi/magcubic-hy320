@@ -1,0 +1,44 @@
+# tier|package|what it is. Only packages actually installed are touched.
+# spy: reported droppers, proxies, telemetry and updaters that reinstall them.
+spy|com.hotack.silentsdk|residential proxy
+spy|com.hotack.writesn|proxy helper, device ID
+spy|com.htc.expandsdk|ad injection
+spy|com.htc.eventuploadservice|telemetry, can install apps
+spy|com.htc.htclauncherhighenglishd08|launcher reported as malicious; skipped while it is a home screen
+spy|com.htc.storeos|silent app installer
+spy|com.hy.storeos|vendor app store
+spy|com.htc.htcotaupdate|vendor updater, reinstalls removed apps
+spy|com.hy.hyotaupdate|vendor updater
+spy|com.softwinner.update|vendor updater
+spy|android.rockchip.update.service|vendor updater
+spy|com.huawei.connection|casting service that phones home
+spy|com.toofifi.lineserver|casting service that phones home
+# bloat: no function the launcher needs.
+bloat|com.mobisystems.office|office suite
+bloat|com.htc.hyk_test|factory test
+bloat|com.htc.hyk_test_pcba|factory test
+bloat|com.softwinner.agingdragonbox|factory burn-in test
+bloat|com.softwinner.dragonbox|factory test
+bloat|com.htc.closedialog|vendor popup
+bloat|com.htc.clearmemory|vendor task killer
+bloat|com.htc.screensaver|vendor screensaver
+bloat|com.android.nfx|vendor service
+bloat|com.google.android.katniss|Google voice search
+bloat|com.google.android.backdrop|Google screensaver
+bloat|com.google.android.feedback|Google feedback
+bloat|com.android.music|music player
+bloat|com.android.musicfx|music effects
+# cast: phone screen sharing. Only with "cast", since it removes AirPlay, DLNA and Miracast.
+cast|com.mphotool.airplay|AirPlay
+cast|com.mphotool.dlna|DLNA
+cast|com.mphotool.usbcastserver|USB casting
+cast|com.softwinner.miracastReceiver|Miracast
+cast|com.htc.samescreen|screen mirroring
+# keep: never disabled, even if named on the command line.
+keep|com.htc.magcubicos|keystone, inputs, stock home
+keep|com.hysd.vafocus|autofocus
+keep|com.android.toofifi|may be HDMI input
+keep|com.softwinner.awlivetv|may be HDMI input
+keep|com.android.settings|Android settings
+keep|com.android.systemui|system
+keep|com.android.vending|decided by hand after checking its signer

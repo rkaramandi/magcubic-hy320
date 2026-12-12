@@ -1,0 +1,7 @@
+keys/
+*.apk
+*.img
+.DS_Store
+hy320-audit-*/
+hy320-backup*/
+hy320-disabled-*.log
