@@ -10,6 +10,8 @@ The scripts live next to this file. Each one explains itself in its first lines.
 
 *Status: every step has been done and tested on one HY320 Pro (firmware `Projector_20260713.153921`).*
 
+**Netflix will not play on this projector.** It has no Widevine L1. The stack that is present is Level 3 only (`ro.boot.drmkey` is false, and `liboemcrypto.so` is missing). Official Netflix builds refuse the device. Do not spend a step trying to install or patch Netflix. Nothing in this procedure adds L1.
+
 ---
 
 ## What you need

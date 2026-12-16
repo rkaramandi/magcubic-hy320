@@ -6,6 +6,8 @@ Point an agent at [REPRODUCE.md](REPRODUCE.md) and tell it to follow **Rules for
 
 This repository does not include a launcher. Bring your own home screen, and point the remote's keystone, Wi-Fi and Bluetooth keys at a system app you sign yourself. `sign-projector.sh` signs that APK with the public AOSP platform test key, which is what this firmware already trusts. The key is downloaded when missing and is not stored here.
 
+**This projector has no Widevine L1, so Netflix cannot play on it.** The Widevine stack that is present comes up as Level 3 and stays there: `ro.boot.drmkey` is false, `liboemcrypto.so` is not on the device, and the HAL reports no trusted OS. Netflix's TV app then says the device is not compatible (error -13). The official phone app says the device is not supported. Level 1 is a key written into the chip at the factory. Sideloading an app, or the cleaning steps here, does not add it. The stock firmware did not ship a Netflix player. It shipped a small remote helper (`com.android.nfx`) aimed at the phone app, which is not a certified Netflix device.
+
 Before you publish anything from your own unit, strip the device serial, MAC addresses, LAN addresses and account names.
 
 ## Step by step
