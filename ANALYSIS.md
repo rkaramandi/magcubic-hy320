@@ -1,8 +1,5 @@
 # Magcubic HY320 Pro: what's inside, what it phones home to, and how to clean it
 
-> [!WARNING]
-> **This projector has no Widevine L1, so Netflix cannot play on it.** The Widevine library on the device comes up as Level 3 only. `ro.boot.drmkey` is false, `liboemcrypto.so` is absent, and the HAL reports no trusted OS. The official TV app (`com.netflix.ninja`) shows that the device is not compatible (error -13). The official phone app (`com.netflix.mediaclient`) shows that the device is not supported. Level 1 keys are written into the chip at the factory. No sideload and no reflash adds them. The stock image did not include a Netflix player. It included an accessibility helper (`com.android.nfx`) aimed at the phone app, and that helper does not make the projector a certified Netflix device.
-
 A hands-on look at a budget Android 14 projector (sold as Magcubic / "Magiccubic" HY320 Pro): how to get ADB on it,
 what the firmware contains, what it tries to reach on the internet, and how it was debloated and reflashed.
 
@@ -10,6 +7,14 @@ what the firmware contains, what it tries to reach on the internet, and how it w
 
 Want to do this yourself, or have an AI agent do it for you? See [REPRODUCE.md](REPRODUCE.md). It has the exact
 steps, safety rules for agents and ready-to-paste prompts.
+
+## Netflix
+
+This projector has no Widevine L1, so Netflix cannot play on the device itself.
+
+The Widevine library on the device comes up as Level 3 only. `ro.boot.drmkey` is false, `liboemcrypto.so` is absent, and the HAL reports no trusted OS. The official TV app (`com.netflix.ninja`) shows that the device is not compatible (error -13). The official phone app (`com.netflix.mediaclient`) shows that the device is not supported.
+
+Level 1 keys are written into the chip at the factory. No sideload and no reflash adds them. The stock image did not include a Netflix player. It included an accessibility helper (`com.android.nfx`) aimed at the phone app, and that helper does not make the projector a certified Netflix device.
 
 ## The device
 
